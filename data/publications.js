@@ -12,7 +12,7 @@
 
 window.PUBLICATIONS_DATA = {
   metrics: {
-    citations: 400,
+    citations: 407,
     h_index: 8,
     i10_index: 8,
     citations_by_year: [
@@ -62,11 +62,11 @@ window.PUBLICATIONS_DATA = {
       },
       {
         year: 2025,
-        citations: 101
+        citations: 102
       },
       {
         year: 2026,
-        citations: 91
+        citations: 96
       }
     ]
   },
@@ -118,7 +118,7 @@ window.PUBLICATIONS_DATA = {
       venue: "Neural Computing and Applications, vol. 38, no. 1",
       doi: "https://doi.org/10.1007/s00521-025-11749-7",
       type: "journal",
-      citations: 4,
+      citations: 6,
       highlight: false
     },
     {
@@ -158,7 +158,7 @@ window.PUBLICATIONS_DATA = {
       venue: "Neural Computing and Applications",
       doi: "https://doi.org/10.1007/s00521-025-11455-4",
       type: "journal",
-      citations: 28,
+      citations: 29,
       highlight: false
     },
     {
@@ -208,7 +208,7 @@ window.PUBLICATIONS_DATA = {
       venue: "Neural Computing and Applications",
       doi: "https://doi.org/10.1007/s00521-024-10397-7",
       type: "journal",
-      citations: 14,
+      citations: 15,
       highlight: false
     },
     {
@@ -278,7 +278,7 @@ window.PUBLICATIONS_DATA = {
       venue: "Neural Computing and Applications, vol. 35, no. 7, pp. 5145–5154",
       doi: "https://doi.org/10.1007/s00521-021-06163-8",
       type: "journal",
-      citations: 149,
+      citations: 151,
       highlight: true
     },
     {
@@ -378,7 +378,7 @@ window.PUBLICATIONS_DATA = {
       venue: "2015 International Joint Conference on Neural Networks (IJCNN)",
       doi: "https://doi.org/10.1109/IJCNN.2015.7280405",
       type: "conference",
-      citations: 7,
+      citations: 8,
       highlight: false
     },
     {
