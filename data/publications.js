@@ -12,7 +12,7 @@
 
 window.PUBLICATIONS_DATA = {
   metrics: {
-    citations: 407,
+    citations: 408,
     h_index: 9,
     i10_index: 8,
     citations_by_year: [
@@ -66,7 +66,7 @@ window.PUBLICATIONS_DATA = {
       },
       {
         year: 2026,
-        citations: 96
+        citations: 97
       }
     ]
   },
@@ -208,7 +208,7 @@ window.PUBLICATIONS_DATA = {
       venue: "Neural Computing and Applications",
       doi: "https://doi.org/10.1007/s00521-024-10397-7",
       type: "journal",
-      citations: 15,
+      citations: 16,
       highlight: false
     },
     {
