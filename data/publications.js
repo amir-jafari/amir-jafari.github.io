@@ -12,7 +12,7 @@
 
 window.PUBLICATIONS_DATA = {
   metrics: {
-    citations: 409,
+    citations: 410,
     h_index: 9,
     i10_index: 8,
     citations_by_year: [
@@ -66,7 +66,7 @@ window.PUBLICATIONS_DATA = {
       },
       {
         year: 2026,
-        citations: 98
+        citations: 99
       }
     ]
   },
@@ -378,7 +378,7 @@ window.PUBLICATIONS_DATA = {
       venue: "2015 International Joint Conference on Neural Networks (IJCNN)",
       doi: "https://doi.org/10.1109/IJCNN.2015.7280405",
       type: "conference",
-      citations: 7,
+      citations: 8,
       highlight: false
     },
     {
