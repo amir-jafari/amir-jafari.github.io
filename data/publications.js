@@ -208,7 +208,7 @@ window.PUBLICATIONS_DATA = {
       venue: "Neural Computing and Applications",
       doi: "https://doi.org/10.1007/s00521-024-10397-7",
       type: "journal",
-      citations: 17,
+      citations: 18,
       highlight: false
     },
     {
@@ -378,7 +378,7 @@ window.PUBLICATIONS_DATA = {
       venue: "2015 International Joint Conference on Neural Networks (IJCNN)",
       doi: "https://doi.org/10.1109/IJCNN.2015.7280405",
       type: "conference",
-      citations: 8,
+      citations: 7,
       highlight: false
     },
     {
